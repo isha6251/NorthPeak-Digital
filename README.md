@@ -1,16 +1,99 @@
-# React + Vite
+# 🚀 NorthPeak Digital - Agency Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, responsive one-page agency website built as part of the **Digital Heroes Internship Qualification Task**.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🔗https://northpeak-digital12.netlify.app/
 
-## React Compiler
+## 📂 GitHub Repository
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🔗 https://github.com/isha6251/northpeak-digital
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 📌 Project Overview
+
+NorthPeak Digital is a fictional digital agency website designed to showcase modern web development practices. The website is fully responsive and provides a clean, user-friendly interface across mobile, tablet, and desktop devices.
+
+---
+
+## ✨ Features
+
+- Responsive Navigation Bar
+- Modern Hero Section
+- Services Section (6 Service Cards)
+- Client Testimonials
+- Pricing Plans
+- Contact Form with Client-side Validation
+- Responsive Footer
+- Smooth Scrolling
+- Mobile-First Design
+- Accessible & Semantic HTML
+
+---
+
+## 🛠️ Built With
+
+- React.js
+- Vite
+- Tailwind CSS
+- React Icons
+- JavaScript (ES6)
+
+---
+
+## 📱 Responsive Design
+
+The website is optimized for:
+
+- Mobile (360px+)
+- Tablet (768px+)
+- Desktop (1024px+)
+- Large Desktop (1440px+)
+
+---
+
+## ⚡ Performance
+
+Optimized using Google Lighthouse.
+
+- Performance: 90+
+- Accessibility: 90+
+- Best Practices: 90+
+- SEO: 90+
+
+---
+
+## 📂 Project Structure
+
+```
+src
+│── components
+│   ├── Navbar.jsx
+│   ├── Hero.jsx
+│   ├── Services.jsx
+│   ├── Testimonials.jsx
+│   ├── Pricing.jsx
+│   ├── Contact.jsx
+│   └── Footer.jsx
+│
+├── App.jsx
+├── main.jsx
+```
+
+---
+
+## 👨‍💻 Author
+
+Isha
+
+GitHub: https://github.com/isha6251
+
+LinkedIn: https://linkedin.com/in/isha-jangra-7120453a1
+
+---
+
+## 📄 License
+
+This project was created for the **Digital Heroes Internship Qualification Task** and is intended for educational purposes.
